@@ -90,4 +90,4 @@ For Florida sailings there is no driving option worth discussing, so parking at 
 
 ## The Calgary parking plan, in one paragraph
 
-Two or more people: YYC Economy lot, booked online the day the flights are confirmed, about C$112 plus GST for a 7-night cruise at today's posted rates and roughly C$126 under the 2027 table, with AMA knocking off another fifth. One person: a return taxi or the Route 500 bus. Winter: weigh the covered parkade against the saving, and leave the coats in the car either way.
+Two or more people: YYC Economy lot, booked online the day the flights are confirmed, about C$112 plus GST for a 7-night cruise at today's posted rates and roughly C$126 under the 2027 table, with AMA knocking off another fifth. Four people heading to Vancouver: price [the drive over the Rockies](/driving-calgary-to-vancouver-for-alaska-cruise/) before you book any of it. One person: a return taxi or the Route 500 bus. Winter: weigh the covered parkade against the saving, and leave the coats in the car either way.

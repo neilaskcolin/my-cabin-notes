@@ -17,7 +17,7 @@ Cruise lines reward military service in three different ways: a cheaper fare, a 
 ## Three kinds of military discount, and why the type matters
 - **A separate military fare.** Royal Caribbean, Carnival and MSC publish a distinct rate for qualifying sailings. It can be a big saving or almost nothing, because it sits beside public sales rather than on top of them.
 - **A fixed dollar amount off.** Celebrity's program works this way. You know the saving before you look at the fare.
-- **Onboard credit.** Princess leads here. The fare is unchanged, but you get spending money for drinks, excursions or the spa. It is worth face value only if you would have spent that much anyway.
+- **Onboard credit.** Princess leads here. The fare is unchanged, but you get spending money for drinks, excursions or the spa. It is worth face value only if you would have spent that much anyway, a test [the onboard credit versus cash discount note](/onboard-credit-or-cash-discount/) walks through.
 
 ## Cruise line military programs compared
 | Line | Benefit | Serving | Retired or veteran | Family | Canadian Forces? | How you prove it |
