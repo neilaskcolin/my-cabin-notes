@@ -56,7 +56,9 @@ Calgary to Canada Place is about 970 kilometres: the Trans-Canada through Banff,
 
 The cash difference is small. Driving pulls ahead with three or four of you in one vehicle, because fuel and parking do not grow with headcount and flights do, and when you want the drive itself: a night in Kelowna, the Rockies on the way home. Count a Parks Canada pass if you stop inside Banff, Yoho or Glacier, and check the Coquihalla forecast in May and September, when the summit can still see snow.
 
-Book the terminal parking when you book the cruise: the garage under Canada Place fills on peak Saturdays and walk-up rates are higher. Shuttle lots and Richmond park-and-cruise hotels are the cheaper alternatives.
+## Where does the car go while you cruise?
+
+Drivers: book the terminal parking when you book the cruise: the garage under Canada Place fills on peak Saturdays and walk-up rates are higher. Shuttle lots and Richmond park-and-cruise hotels are the cheaper alternatives.
 
 **Watch out:** if you fly, the car still has to live somewhere for nine days. The posted rates and the walk-versus-parkade question are in [Calgary airport parking for a cruise](/calgary-airport-parking-for-a-cruise/); the Economy lot is about half the price of the long-term parkade.
 
