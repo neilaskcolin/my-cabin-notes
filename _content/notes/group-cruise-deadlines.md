@@ -17,7 +17,7 @@ Final payment on a group cruise falls 75 to 120 days before sailing on most line
 
 ## When is final payment due on a group cruise?
 
-The published final payment dates below are the lines' standard schedules in late 2026. Group contracts often use the same dates, but a contract can set an earlier one, so the contract wins.
+The published final payment dates below are the lines' standard schedules in late 2026. Group contracts often use the same dates, but a contract can set an earlier one, so the contract wins. The same applies to a single cabin bought from an agency's block, which is why [a consolidator fare](/cruise-consolidator-fare/) needs its dates checked too.
 
 | Line | Final payment, days before sailing |
 |---|---|

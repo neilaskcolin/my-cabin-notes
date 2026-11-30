@@ -62,7 +62,7 @@ Most big lines score each sailing with amenity points, sometimes called GAP, and
 - Prepaid gratuities for a cabin or two
 - A group photo, specialty dining for the organiser, or an upgraded internet package
 
-Points are richest when a block opens early, often within weeks of the sailing going on sale, and shrink as the ship fills.
+Points are richest when a block opens early and shrink as the ship fills; big agencies bank them the same way to fund [consolidator fares](/cruise-consolidator-fare/).
 
 ## How does a group block actually work?
 
