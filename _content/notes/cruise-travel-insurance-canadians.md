@@ -17,7 +17,7 @@ Your provincial health card is close to worthless on a cruise. Whether you carry
 
 ## Does OHIP or your provincial plan cover you on a cruise?
 
-Barely, and in Ontario's case not at all. Ontario stopped reimbursing out-of-country emergency care in January 2020. The other provinces still pay something towards a hospital stay abroad, but it is a fixed daily amount in the tens or low hundreds of dollars against US hospital bills that run into the thousands per day. None of them pay for:
+Barely, and in Ontario's case not at all. Ontario stopped reimbursing out-of-country emergency care in January 2020. The other provinces still pay something towards a hospital stay abroad, but it is a fixed daily amount in the tens or low hundreds of dollars against US hospital bills that run into the thousands per day, and the gap is just as wide on a long-haul trip such as [a Japan cruise](/japan-cruise-cost-from-canada/). None of them pay for:
 
 - Treatment in a ship's medical centre, which bills privately to your onboard account
 - A helicopter or air-ambulance evacuation from a ship
