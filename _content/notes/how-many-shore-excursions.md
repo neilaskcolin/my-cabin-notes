@@ -50,7 +50,7 @@ The Mediterranean is the exception where more is better, because ports like Civi
 
 Ship tours cost more and run in bigger groups, but the ship waits if its own tour runs late and refunds you if the tour is cancelled. Independent operators are often 20–40% cheaper with smaller groups and better guides, and many are the same companies the ship sells, minus the markup.
 
-The sensible split: book the ship's tour for anything far from the pier, in a port with chaotic traffic, or in a tender port, and book independently for close-in activities with a generous buffer. Whatever you book, aim to be back on board an hour before all-aboard, and carry the ship's port agent phone number from the daily program.
+The sensible split: book the ship's tour for anything far from the pier, in a port with chaotic traffic, or in a tender port, and book independently for close-in activities with a generous buffer. Where the trains are excellent, as they are on [a Japan cruise](/japan-cruise-cost-from-canada/), doing a port by rail can cost a tenth of the ship's tour. Whatever you book, aim to be back on board an hour before all-aboard, and carry the ship's port agent phone number from the daily program.
 
 > **Watch out:** travel insurance usually treats a missed ship on an independent tour as your responsibility. Flights to the next port from Cozumel or Skagway are expensive and infrequent. The buffer is cheaper than the flight.
 

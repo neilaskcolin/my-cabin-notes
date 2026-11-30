@@ -74,7 +74,7 @@ If a storm closes the airport and you miss the ship anyway, insurance is what ge
 
 ## Is January a good time to book a cruise for later in the year?
 
-Yes, and that is the other reason January matters. Wave season, the cruise industry's biggest selling period, runs from early January to about the end of March. Lines compete with onboard credit, reduced deposits, free or discounted drink and wifi packages, and third- and fourth-guest deals. The offers are strongest on sailings six to twelve months out.
+Yes, and that is the other reason January matters. Wave season, the cruise industry's biggest selling period, runs from early January to about the end of March. Lines compete with onboard credit, reduced deposits, free or discounted drink and wifi packages, and third- and fourth-guest deals. The offers are strongest on sailings six to twelve months out, and an agency holding block space may add its own extras on top, as [the note on consolidator fares](/cruise-consolidator-fare/) explains.
 
 For Canadians that mostly means two things. If you want a summer Alaska cruise, especially in school holidays, the pick of cabins is available in January and the deposit is often smaller than usual. If you want next winter's Caribbean, January is when the following year's sailings are fully open and priced.
 
