@@ -17,7 +17,7 @@ A 7-night Alaska cruise out of Canada Place costs a couple somewhere between abo
 ## What decides the price of an Alaska cruise
 Two things drive almost everything: when you sail and which cabin you pick.
 
-- **Season.** May and September fares sit at the bottom of the range. Late June to mid-August, when schools are out across Canada and the US, is peak and can add US$300–600 per person.
+- **Season.** May and September fares sit at the bottom of the range. Late June to mid-August, when schools are out across Canada and the US, is peak and can add US$300–600 per person. The first half of June is the sweet spot between the two, as the note on [where to cruise in June from Canada](/where-to-cruise-in-june-from-canada/) explains.
 - **Cabin.** Inside cabins run about US$700–1,100 per person in the shoulder months; balconies about US$1,200–2,000. Alaska is the itinerary where a balcony earns its keep, with full days of scenic cruising and a glacier morning you can watch in your dressing gown.
 - **Line and ship.** Premium lines price higher but include more. Mass-market ships are cheaper up front with more add-ons.
 
