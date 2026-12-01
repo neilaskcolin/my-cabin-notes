@@ -40,7 +40,7 @@ Whatever the line calls it, get three things in writing from the access desk: th
 
 ## When do you need to book an accessible cabin for Alaska?
 
-Earlier than anything else on the trip. A ship carries from a handful of accessible cabins to a few dozen across all grades, and July and August sailings fill them first.
+Earlier than anything else on the trip. A ship carries from a handful of accessible cabins to a few dozen across all grades, and July and August sailings fill them first; [early June](/where-to-cruise-in-june-from-canada/) gives you more choice and a lower fare.
 
 1. **Hold the accessible cabin** as soon as your dates firm up, for peak summer 12 to 18 months out, before flights, hotels or the land tour.
 2. **Return the special needs form** promptly. Royal Caribbean asks for 30 days' notice for equipment such as commode chairs and 60 days for sign-language interpreters; other lines have similar windows.
