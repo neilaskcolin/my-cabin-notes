@@ -48,7 +48,7 @@ A couple flying in from Calgary, Toronto or Chicago adds a return flight of roug
 ### Getting to the ship from Metro Vancouver
 The cheapest route is the SkyTrain. The Expo Line and Canada Line both stop at Waterfront, a few minutes' walk from Canada Place, and TransLink charges a one-zone fare at weekends and weekday evenings, so a couple travels for a handful of dollars each way. A taxi or rideshare from Burnaby, Richmond or Surrey runs roughly C$40–80 each way.
 
-Driving is the expensive option. Pre-booked parking at the terminal costs about C$210–280 for a week at recent rates; off-site lots and hotel park-and-cruise deals are cheaper. Coming from Vancouver Island or the Sunshine Coast, factor in BC Ferries and a generous buffer, because a missed sailing is a missed ship.
+Driving is the expensive option. Pre-booked parking at the terminal costs about C$210–280 for a week at recent rates; off-site lots and hotel park-and-cruise deals are cheaper, and [whether to drive or fly from Calgary](/driving-calgary-to-vancouver-for-alaska-cruise/) is its own calculation. Coming from Vancouver Island or the Sunshine Coast, factor in BC Ferries and a generous buffer, because a missed sailing is a missed ship.
 
 > **Watch out:** every port on the itinerary is in the United States, so this is not a domestic trip. MSP and other provincial plans pay a fraction of US hospital bills, and the ship's medical centre charges in US dollars. Buy travel medical insurance (what to look for is in [cruise travel insurance for Canadians](/cruise-travel-insurance-canadians/)) and carry a valid passport; [what counts as valid, and what NEXUS and birth certificates can and cannot do](/passport-for-alaska-cruise-from-vancouver/) is its own note.
 

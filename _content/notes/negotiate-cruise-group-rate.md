@@ -19,7 +19,7 @@ Yes, within limits. The fare on a group cruise is set by the line's revenue syst
 
 Cruise pricing is run by the same yield systems that price airline seats. A group desk agent cannot type in a lower number; what they can do is hand out things that cost the line less than a fare cut would. A free berth on a ship that would otherwise sail with an empty bed costs very little. Onboard credit is spent in the line's own bars and shops. A cocktail party uses a lounge that sits empty on a sea day.
 
-So experienced organisers stop arguing about dollars off and start listing extras. First, know the baseline: [the 8-cabin rule and what a standard group gets](/group-cruise-booking-8-cabins/) covers tour conductor credit and amenity points, which are the starting point for everything below.
+So experienced organisers stop arguing about dollars off and start listing extras, knowing that [credit is only as good as cash if the group would spend it](/onboard-credit-or-cash-discount/). First, know the baseline: [the 8-cabin rule and what a standard group gets](/group-cruise-booking-8-cabins/) covers tour conductor credit and amenity points, which are the starting point for everything below.
 
 ## What is actually negotiable on a group cruise booking?
 

@@ -71,7 +71,7 @@ You cannot fix it in advance, but you can shrink it and pay for it cleverly.
 
 ## Is buying onboard credit in Canadian dollars worth it?
 
-Usually, yes, for money you know you will spend. If you pay for onboard credit in Canadian dollars before sailing, you have effectively bought US dollars for the ship at today's rate, and the gratuities and drinks it covers stop floating. It is not refundable in cash if unused, so buy only what you will certainly spend.
+Usually, yes, for money you know you will spend. If you pay for onboard credit in Canadian dollars before sailing, you have effectively bought US dollars for the ship at today's rate, and the gratuities and drinks it covers stop floating. It is not refundable in cash if unused, so buy only what you will certainly spend, and when a promotion offers [onboard credit or a cash discount](/onboard-credit-or-cash-discount/), convert the credit before comparing.
 
 ## Should Canadians hold US dollars for a cruise?
 
