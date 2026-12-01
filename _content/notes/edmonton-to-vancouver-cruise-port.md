@@ -64,7 +64,7 @@ Edmonton to Canada Place is about 1,160 kilometres by road: Highway 16 west thro
 - cruise-length parking at the Canada Place parkade, listed at C$25–30 a day with seasonal rates, so roughly C$200–240 for a 7-night sailing plus a pre-cruise night
 - the height limit: the parkade takes vehicles up to about 1.98 m on one level and 2.05 m on another, so a tall SUV with a roof box may be sent elsewhere
 
-For two people that bill nearly always exceeds two return flights plus the SkyTrain. For four adults in one vehicle, driving can win, and it leaves a car in Vancouver for a few days after the cruise. Pre-book the parkade for a guaranteed stall rather than arriving hopeful on a summer Saturday.
+For two people that bill nearly always exceeds two return flights plus the SkyTrain. For four adults in one vehicle, driving can win, and it leaves a car in Vancouver for a few days after the cruise. The same fly-or-drive sum from Calgary, 200 kilometres shorter, is in [what an Alaska cruise costs from Calgary](/calgary-to-alaska-cruise-cost/). Pre-book the parkade for a guaranteed stall rather than arriving hopeful on a summer Saturday.
 
 > **Watch out:** a car makes the trip feel flexible, but the Coquihalla closes in bad weather even in May and September. Build a spare day into a driving plan the same way you would fly in early.
 
