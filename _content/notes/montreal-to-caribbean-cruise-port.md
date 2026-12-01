@@ -68,7 +68,7 @@ In Fort Lauderdale, the hotels along 17th Street Causeway sit between the airpor
 
 ## Is Plattsburgh or Burlington cheaper for Quebec cruisers?
 
-Plattsburgh airport is about an hour south of Montreal and markets itself as Montreal's US airport, with low-cost flights to Florida. Burlington is a little further. The headline fare can be well below a Trudeau departure, but add it all up:
+Plattsburgh airport is about an hour south of Montreal and markets itself as Montreal's US airport, with low-cost flights to Florida. Burlington is a little further. In summer, Quebecers who would rather not fly at all can drive five hours to Boston for a [Bermuda cruise](/bermuda-cruise-cost-from-canada/) instead. The headline fare can be well below a Trudeau departure, but add it all up:
 
 - the border crossing both ways, which can be slow on a Friday afternoon
 - parking for the length of the cruise

@@ -56,7 +56,7 @@ The expensive weeks are the ones when the whole country is trying to fly:
 
 - **Victoria Day, Monday 24 May.** The first summer long weekend; Vancouver flights and hotels jump.
 - **Canada Day, Thursday 1 July.** Many take the Friday too, making a four-day weekend.
-- **Late June to late August.** Schools out across Canada and the US, so peak fares and peak cruise prices arrive together.
+- **Late June to late August.** Schools out across Canada and the US, so peak fares and peak cruise prices arrive together. Sail in the first half of June and both are cheaper; [where to cruise in June from Canada](/where-to-cruise-in-june-from-canada/) has the detail.
 - **The civic holiday, Monday 2 August.** A busy Vancouver weekend in most provinces.
 - **Labour Day, Monday 6 September.** The last summer rush; the week after is often the cheapest of the season.
 
